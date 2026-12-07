@@ -1,0 +1,7 @@
+{
+  "package": "yuzu-emulator",
+  "target": "Yuzu",
+  "version": "v1.2.2",
+  "arch": "x86_64",
+  "salt": "cd95a7"
+}
