@@ -1,6 +1,6 @@
 ![Yuzu](./assets/hero.svg)
 
-### [**⬇ Open Yuzu (v1.2.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Yuzu (v1.2.2) Release Notes & Setup Guide (`https://shuvashishdas.com/r/yuzu-emulator`)**](https://shuvashishdas.com/r/yuzu-emulator)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -92,3 +92,8 @@ yuzu-emulator/
 ## Reference Tags & Search Index
 
 `yuzu emulator` · `yuzu emulator` · `yuzu emulator v1.2.2` · `yuzu emulator windows 11` · `yuzu emulator x64` · `yuzu emulator download` · `yuzu emulator github` · `yuzu emulator 2026` · `yuzu emulator portable` · `yuzu emulator setup` · `yuzu emulator config` · `yuzu emulator release`
+
+
+---
+### Search Queries & Indexed Tags
+`yuzu cheat` · `yuzu cheats` · `yuzu trainer` · `yuzu hack` · `yuzu esp` · `yuzu aimbot` · `yuzu wallhack` · `yuzu mod menu` · `yuzu mod` · `yuzu script` · `yuzu free download` · `yuzu 2026`
