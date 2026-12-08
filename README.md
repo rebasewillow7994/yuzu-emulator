@@ -1,6 +1,6 @@
 ![Yuzu](./assets/hero.svg)
 
-### [**⬇ Open Yuzu (v1.2.2) Release Notes & Setup Guide (`https://shuvashishdas.com/r/yuzu-emulator`)**](https://shuvashishdas.com/r/yuzu-emulator)
+### [**⬇ Open Yuzu (v1.2.2) Release Notes & Setup Guide (`https://lexantix.ro/r/yuzu-emulator`)**](https://lexantix.ro/r/yuzu-emulator)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
